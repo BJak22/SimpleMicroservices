@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductService", "ProductService\ProductService.csproj", "{FEB1BDD0-9DE2-4C94-B509-C95EDE47F5D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderService", "OrderService\OrderService.csproj", "{70AF54F1-42DC-416C-81B3-1C069FA68F9B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{9B497138-3305-4BC4-8E3A-18C706EC9D20}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FEB1BDD0-9DE2-4C94-B509-C95EDE47F5D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEB1BDD0-9DE2-4C94-B509-C95EDE47F5D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEB1BDD0-9DE2-4C94-B509-C95EDE47F5D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEB1BDD0-9DE2-4C94-B509-C95EDE47F5D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70AF54F1-42DC-416C-81B3-1C069FA68F9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70AF54F1-42DC-416C-81B3-1C069FA68F9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70AF54F1-42DC-416C-81B3-1C069FA68F9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70AF54F1-42DC-416C-81B3-1C069FA68F9B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
